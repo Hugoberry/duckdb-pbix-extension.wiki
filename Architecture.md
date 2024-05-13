@@ -1,6 +1,6 @@
 # Vertipaq file system
 
-Vertipaq data structures that can be viewed from files usually located under `C:\Users\{Username}\Microsoft\Power BI Desktop Store App\AnalysisServicesWorkspaces\AnalysisServicesWorkspace_{GUID}`.
+Vertipaq data structures that can be viewed from files usually located under `C:\Users\{Username}\Microsoft\Power BI Desktop Store App\AnalysisServicesWorkspaces\AnalysisServicesWorkspace_{GUID}\Data\{GUID}.db`
 
 `{Table} ({TableID}).tbl` folders contains the following
 - `#.{Table} ({TableID}).Column ({ColumnID}).dictionary` file for all the HASH encoded columns
