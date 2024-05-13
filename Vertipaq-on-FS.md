@@ -1,5 +1,3 @@
-# Vertipaq on FS
-
 Vertipaq data structures backed by the file system are usually located under `C:\Users\{Username}\Microsoft\Power BI Desktop Store App\AnalysisServicesWorkspaces\AnalysisServicesWorkspace_{GUID}\Data\{GUID}.db` for the opened pbix file.
 
 `{Table} ({TableID}).tbl` folders contains the following
