@@ -26,3 +26,25 @@ Vertipaq data structures backed by the file system are usually located under `C:
 > `#` is an internal version number the system assigns to each version of this object. This version number does not have to match the version number of other objects in the same model.
 > 
 > `.0.` is the segment number
+
+## Example
+Here is an example of file setup for a model with a single table `Fruit RLE` and two columns `Qty` and `Type`:
+```
+│   0.CryptKey.bin
+│   metadata.sqlitedb
+│
+├───Fruit RLE (427).tbl
+│   │   0.Fruit RLE (427).Type (430).dictionary
+│   │   1.H$Fruit RLE (427)$Qty (431).hidx
+│   │
+│   └───432.prt
+│           0.Fruit RLE (427).Qty (431).0.idf
+│           0.Fruit RLE (427).Qty (431).0.idfmeta
+│           0.Fruit RLE (427).Type (430).0.idf
+│           0.Fruit RLE (427).Type (430).0.idfmeta
+│
+├───H$Fruit RLE (427)$Qty (431)$(476).tbl
+│   └───479.prt
+└───H$Fruit RLE (427)$Type (430)$(459).tbl
+    └───462.prt
+```
